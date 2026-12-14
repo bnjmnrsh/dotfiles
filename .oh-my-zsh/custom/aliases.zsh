@@ -28,6 +28,6 @@ alias restart='source "$HOME/.zshrc" && clear'
 # Better Commits
 alias bc="better-commits"
 
-# Load project specifc aliases (.gitignored)
+# Load project specific aliases (.gitignored)
 [[ -r "$HOME/.oh-my-zsh/custom/.project-aliases" ]] && source "$HOME/.oh-my-zsh/custom/.project-aliases"
 

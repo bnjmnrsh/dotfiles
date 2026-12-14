@@ -28,7 +28,7 @@ HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew bundle check --no-upgrade \
 
 ## Applications and shell framework
 
-Homebrew, Oh My Zsh, Volta, Laravel Herd, Visual Studio Code, Warp, and Windsurf are machine prerequisites when their existing configuration is useful. Their installation, activation, upgrades, and configuration are outside this recovery. The Cobalt2 theme is tracked as a custom theme. Oh My Zsh's recorded framework revision (`964ddf789b022b6958b27d02d7fa54f552de21e9`) is informational, not a required pin; use bundled plugins only.
+Homebrew, Oh My Zsh, Volta, Laravel Herd, Visual Studio Code, and Warp are machine prerequisites when their existing configuration is useful. Their installation, activation, upgrades, and configuration are outside this recovery. The Cobalt2 theme is tracked as a custom theme. Oh My Zsh's recorded framework revision (`964ddf789b022b6958b27d02d7fa54f552de21e9`) is informational, not a required pin; use bundled plugins only.
 
 The tracked Git configuration has an LFS filter, but `git-lfs` is not installed on this machine. Install it only if a repository that needs LFS is being restored.
 

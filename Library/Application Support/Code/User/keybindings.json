@@ -7,10 +7,6 @@
     "key": "cmd+k cmd+e",
     "command": "workbench.files.action.focusFilesExplorer"
   },
-    {
-    "key": "cmd+k cmd+g",
-    "command": "vscode-chatgpt.view.focus"
-  },
   /**
    * File explorer specific shortcuts
    **/
@@ -141,14 +137,6 @@
     "key": "shift+cmd+a",
     "command": "-notification.acceptPrimaryAction",
     "when": "notificationFocus || notificationToastsVisible"
-},
-{
-    "key": "shift+cmd+l",
-    "command": "vscode-augment.focusAugmentPanel"
-},
-{
-    "key": "ctrl+cmd+i",
-    "command": "-vscode-augment.focusAugmentPanel"
 },
 {
     "key": "shift+enter",
