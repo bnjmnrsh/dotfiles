@@ -34,11 +34,6 @@ path=("$VOLTA_HOME/bin" $path "$PNPM_HOME")
 # Use Z for a smarter cd.
 #. $HOMEBREW_PREFIX/etc/profile.d/z.sh
 
-# xdebug
-XDEBUG_CONFIG="idekey=VSCODE"
-
-
-
 # Herd injected PHP 8.3 configuration.
 export HERD_PHP_83_INI_SCAN_DIR="$HOME/Library/Application Support/Herd/config/php/83/"
 

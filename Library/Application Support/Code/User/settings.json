@@ -33,9 +33,6 @@
     "php-docblocker.alignParams": true,
     "php-docblocker.alignReturn": true,
     "php-docblocker.useShortNames": true,
-    "phpfmt.passes": [
-        "AlignPHPCode"
-    ],
     "phpserver.phpConfigPath": "./php.ini",
     "phpCreateClass.finalClass": true,
     "phpCreateClass.strictTypes": true,
@@ -44,19 +41,7 @@
     "phpsab.debug": true,
     "intelephense.environment.phpVersion": "8.2.15",
     "intelephense.format.enable": false,
-    "namespaceResolver.sortNatural": true,
-    "namespaceResolver.sortAlphabetically": true,
-    "namespaceResolver.sortOnSave": true,
-    "namespaceResolver.sort.onSave": true,
-    "namespaceResolver.sort.natural": true,
     "smarty.highlight": true,
-    "beautify.language": {
-        "html": [
-            "smarty"
-        ]
-    },
-    "Prettier-SQL.keywordCase": "upper",
-    "Prettier-SQL.tabulateAlias": true,
     "sqltools.autoConnectTo": "",
     "sqltools.connections": [],
     "sqltools.format": {
@@ -69,7 +54,6 @@
         "mysql",
         "postgres"
     ],
-    "cssvar.postcssPlugins": [],
     "SQL-Formatter-VSCode.dialect": "mysql",
     // Language: HTML
     "html.validate.scripts": false,
@@ -80,12 +64,7 @@
     "xmlTools.enforcePrettySelfClosingTagOnFormat": true,
     "xmlTools.splitAttributesOnFormat": true,
     // Language: JavaScript / TypeScript
-    "javascript.validate.enable": false,
-    "javascript.updateImportsOnFileMove.enabled": "always",
-    "javascript.format.enable": false,
-    "typescript.tsserver.log": "off",
-    "typescript.updateImportsOnFileMove.enabled": "always",
-    "standard.usePackageJson": true,
+    "js/ts.updateImportsOnFileMove.enabled": "always",
     "eslint.workingDirectories": [],
     "eslint.format.enable": true,
     "eslint.useFlatConfig": true,
@@ -96,7 +75,6 @@
         "typescript",
         "typescriptreact"
     ],
-    // Language: JSON
     // Language: CSS/SCSS/LESS
     // WATCH FOR COLLISIONS WITH STYLELINT
     "scss.lint.zeroUnits": "warning",
@@ -135,17 +113,6 @@
     ],
     "stylelint.reportNeedlessDisables": true,
     "stylelint.reportInvalidScopeDisables": true,
-    "cssCustomProperties.languages": [
-        "css",
-        "scss",
-        "less",
-        "astro"
-    ],
-    "cssCustomProperties.files": [
-        "./src/*.css",
-        "./src/*.astro",
-        "./vendor/*.css"
-    ],
     "cssVariables.lookupFiles": [
         "./src/*.css",
         "./src/*.astro",
@@ -205,81 +172,6 @@
             "en-GB"
         ]
     },
-    "cSpell.showAutocompleteSuggestions": true,
-    "cSpell.userWords": [
-        "atlascode",
-        "smacss"
-    ],
-    "cSpell.customDictionaries": {
-        "custom-dictionary-user": {
-            "name": "custom-dictionary-user",
-            "path": "~/.cspell/custom-dictionary-user.txt",
-            "addWords": true,
-            "scope": "user"
-        }
-    },
-    "cSpell.enabledLanguageIds": [
-        "asciidoc",
-        "c",
-        "cpp",
-        "csharp",
-        "css",
-        "elixir",
-        "erlang",
-        "git-commit",
-        "go",
-        "graphql",
-        "handlebars",
-        "haskell",
-        "html",
-        "jade",
-        "java",
-        "javascript",
-        "javascriptreact",
-        "json",
-        "jsonc",
-        "jupyter",
-        "latex",
-        "less",
-        "markdown",
-        "php",
-        "plaintext",
-        "python",
-        "pug",
-        "restructuredtext",
-        "rust",
-        "scala",
-        "scss",
-        "scminput",
-        "swift",
-        "text",
-        "typescript",
-        "typescriptreact",
-        "vue",
-        "yaml",
-        "yml",
-        "astro"
-    ],
-    "cSpell.experimental.enableSettingsViewerV2": true,
-    "cSpell.language": "en,en-GB,lorem",
-    "cSpell.enableFiletypes": [
-        "!c",
-        "!cpp",
-        "!csharp",
-        "!go",
-        "!json",
-        "!python",
-        "!scala",
-        "PHPLog",
-        "ignore",
-        "sass",
-        "sass.hover",
-        "sql",
-        "styled-css",
-        "svelte",
-        "svg",
-        "xml"
-    ],
     // Formatters
     "[astro]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -291,7 +183,9 @@
     "[xml]": {},
     "[javascript]": {
         "editor.formatOnSave": true,
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "js/ts.validate.enabled": false,
+        "js/ts.format.enabled": false
     },
     "[typescript]": {
         "editor.formatOnSave": true,
@@ -299,7 +193,9 @@
     },
     "[javascriptreact]": {
         "editor.formatOnSave": true,
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "js/ts.validate.enabled": false,
+        "js/ts.format.enabled": false
     },
     "[php]": {
         "editor.formatOnSave": true,
@@ -330,11 +226,9 @@
     },
     "[svelte]": {
         // "editor.defaultFormatter": "svelte.svelte-vscode"
-        "svelte.enable-ts-plugin": true,
     },
     "[svg]": {
-        "editor.defaultFormatter": "jock.svg",
-        "svg.preview.mode": "svg",
+        "editor.defaultFormatter": "jock.svg"
     },
     "[sql]": {
         "editor.defaultFormatter": "dorzey.vscode-sqlfluff"
@@ -394,8 +288,6 @@
     "git.allowForcePush": true,
     "git.ignoreRebaseWarning": true,
     "git.openRepositoryInParentFolders": "always",
-    "atlascode.bitbucket.enabled": true,
-    "atlascode.jira.enabled": true,
     "github.copilot.enable": {
         "*": true,
         "plaintext": true,
@@ -422,8 +314,6 @@
 
     // Misc plugin config
     // Code Assistants
-    "genieai.response.showNotification": true,
-    "genieai.promptPrefix.adhoc-enabled": false,
     "cody.commandCodeLenses": true,
     "cody.autocomplete.formatOnAccept": true,
     "codeium.searchMaxWorkspaceFileCount": 3000,
@@ -436,8 +326,6 @@
         "ignore": true
     },
     "supermaven.otherWarning": false,
-    "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
-
 
     "liveServer.settings.donotVerifyTags": true,
     "liveServer.settings.donotShowInfoMsg": true,
@@ -513,14 +401,10 @@
     "workbench.settings.useSplitJSON": true,
     "json.format.keepLines": true,
     "chat.commandCenter.enabled": false,
-    "yaml.schemas": {
-        "file:///Users/anachronistic/.vscode/extensions/atlassian.atlascode-4.0.11/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
-    },
     "redhat.telemetry.enabled": true,
     "[sass]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
-    "augment.chat.userGuidelines": "",
     "[dockercompose]": {
         "editor.insertSpaces": true,
         "editor.tabSize": 2,
@@ -546,8 +430,6 @@
     "github.copilot.chat.completionsFetcher": "electron-fetch",
     "github.copilot.chat.codesearch.enabled": true,
     "github.copilot.nextEditSuggestions.enabled": true,
-    "github.copilot.chat.backgroundCompaction": true,
-    "github.copilot.chat.copilotMemory.enabled": true,
     "github.copilot.chat.anthropic.tools.websearch.enabled": true,
     "github.copilot.chat.githubMcpServer.enabled": true,
     "github.copilot.chat.githubMcpServer.readonly": true,
@@ -680,14 +562,9 @@
         "jq": false,
         "xargs": false,
         "eval": false,
-        "git -C /Users/anachronistic/Documents/WebDev/theDirectors": true,
         "/^(GIT_PAGER=\\S+\\s+)*(PAGER=\\S+\\s+)*git\\s+-C\\s+\\S+\\s+--no-pager\\s+diff\\s+--cached\\b/": true,
         "Invoke-Expression": false,
-        "iex": false,
-        "git -C /Users/anachronistic/Documents/WebDev/payroll": true,
-        "pnpm": true,
-        "gh": true,
-        "git remote": true
+        "iex": false
     },
     "chat.tools.urls.autoApprove": {
         "https://code.visualstudio.com": true,
@@ -713,7 +590,6 @@
     "chat.editing.explainChanges.enabled": true,
     "chat.restoreLastPanelSession": true,
     "chat.viewProgressBadge.enabled": true,
-    "chat.tools.terminal.autoReplyToPrompts": true,
     "chat.mcp.gallery.enabled": true,
     "gitlens.ai.model": "vscode",
     "gitlens.ai.vscode.model": "copilot:gpt-4.1",
@@ -749,6 +625,5 @@
         "**/.gitea/workflows/*.yaml",
         "**/.forgejo/workflows/*.yml",
         "**/.forgejo/workflows/*.yaml"
-    ],
-    "github.copilot.chat.claudeAgent.allowAutoPermissions": true,
+    ]
 }
