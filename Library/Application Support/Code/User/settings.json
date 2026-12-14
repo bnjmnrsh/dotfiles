@@ -6,7 +6,7 @@
         "smarty": "html"
     },
     "emmet.triggerExpansionOnTab": true,
-    "files.defaultLanguage": "js",
+    "files.defaultLanguage": "javascript",
     "files.trimTrailingWhitespace": true,
     "files.associations": {
         "*.inc": "html",
@@ -79,7 +79,7 @@
     "html.format.enable": false,
     "xmlTools.enforcePrettySelfClosingTagOnFormat": true,
     "xmlTools.splitAttributesOnFormat": true,
-    // Language: JavaScript / Typescript
+    // Language: JavaScript / TypeScript
     "javascript.validate.enable": false,
     "javascript.updateImportsOnFileMove.enabled": "always",
     "javascript.format.enable": false,
@@ -371,7 +371,7 @@
     "editor.codeActionsOnSave": {
         "source.fixAll": "explicit"
     },
-    // Appearence & Behaviour
+    // Appearance & Behaviour
     "workbench.preferredLightColorTheme": "Bnjmnrsh Solarized Light",
     "workbench.preferredDarkColorTheme": "Bnjmnrsh Solarized Light",
     "workbench.colorTheme": "Monokai",
@@ -455,7 +455,7 @@
         "**/*.html",
         "**/*.astro",
         "**/*.vue",
-        "**/*.svelt",
+        "**/*.svelte",
         "**/*.php",
         "**/*.css",
         "**/*.scss",
@@ -467,7 +467,7 @@
         "ssh",
         "untitled",
         "vscode-notebook-cell",
-        "ouptut"
+        "output"
     ],
     "todo-tree.general.tagGroups": {
         "TODO": [

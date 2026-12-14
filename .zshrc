@@ -31,7 +31,7 @@ source "$ZSH/oh-my-zsh.sh"
 typeset -U path PATH
 path=("$VOLTA_HOME/bin" $path "$PNPM_HOME")
 
-# Use Z for better for a smarter cd.
+# Use Z for a smarter cd.
 #. $HOMEBREW_PREFIX/etc/profile.d/z.sh
 
 # xdebug
