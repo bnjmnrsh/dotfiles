@@ -13,7 +13,6 @@ plugins=(
 	colored-man-pages
 	extract
 	git
-	lighthouse
 	man
 	macos
 	node
@@ -31,9 +30,6 @@ source "$ZSH/oh-my-zsh.sh"
 typeset -U path PATH
 path=("$VOLTA_HOME/bin" $path "$PNPM_HOME")
 
-# Use Z for a smarter cd.
-#. $HOMEBREW_PREFIX/etc/profile.d/z.sh
-
 # Herd injected PHP 8.3 configuration.
 export HERD_PHP_83_INI_SCAN_DIR="$HOME/Library/Application Support/Herd/config/php/83/"
 
@@ -41,19 +37,9 @@ export HERD_PHP_83_INI_SCAN_DIR="$HOME/Library/Application Support/Herd/config/p
 # Herd injected PHP binary.
 path=("$HOME/Library/Application Support/Herd/bin" $path)
 
-# Added by Windsurf
-path=("$HOME/.codeium/windsurf/bin" $path)
-
-
-
 # Task Master aliases added on 8/7/2025
 alias tm='task-master'
 alias taskmaster='task-master'
-
-if [[ "$TERM_PROGRAM" == "kiro" ]] && (( $+commands[kiro] )); then
-  source "$(kiro --locate-shell-integration-path zsh)"
-fi
-
 
 # Herd injected PHP 8.2 configuration.
 export HERD_PHP_82_INI_SCAN_DIR="$HOME/Library/Application Support/Herd/config/php/82/"
